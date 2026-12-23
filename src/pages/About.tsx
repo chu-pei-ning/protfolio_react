@@ -1,150 +1,118 @@
 import { useTranslation } from 'react-i18next';
-import {
-  FaHtml5, FaCss3Alt, FaJs, FaReact, FaNodeJs, FaGitAlt
-} from 'react-icons/fa';
-import {
-  SiTailwindcss, SiAstro, SiExpress, SiMongodb, SiSass, SiNextdotjs, SiTypescript, SiPostman
-} from 'react-icons/si';
-import { BiLogoPostgresql } from "react-icons/bi";
 import { motion } from 'framer-motion';
 
 type Props = {
   isDark: boolean;
 };
 
-const Skill = ({ icon, label }: { icon: React.ReactNode; label: string }) => (
-  <span className="flex items-center gap-1 hover:underline cursor-pointer">
-    {icon} {label}
-  </span>
-);
+const coreSkills = ['JavaScript', 'React', 'HTML', 'CSS', 'TypeScript'];
+const projectTechnologies = [
+  'Node.js',
+  'Express.js',
+  'MongoDB',
+  'Astro',
+  'Sass',
+  'Tailwind CSS',
+  'Git & GitHub',
+  'Postman',
+];
 
 const About = ({ isDark }: Props) => {
   const { t } = useTranslation();
+  const headingClass = isDark ? 'text-sky-300' : 'text-sky-700';
+  const cardClass = isDark
+    ? 'border-white/10 bg-white/[0.04]'
+    : 'border-slate-200 bg-white';
 
   return (
-    <motion.div
-      initial={{ x: -200, opacity: 0 }}
-      animate={{ x: 0, opacity: 1 }}
-      transition={{ duration: 0.6 }}
-      className={`min-h-[calc(100vh-128px)] px-8 py-12 font-mono ${
-        isDark ? 'bg-[#1e1e2e] text-[#d0d0d0]' : 'bg-[#e6f9ff] text-[#1a1a1a]'
-      }`}
+    <motion.section
+      initial={{ opacity: 0, y: 16 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.5 }}
+      className={`mx-auto min-h-[calc(100vh-112px)] w-full max-w-5xl px-2 py-12 sm:px-6 sm:py-16 ${isDark ? 'text-slate-100' : 'text-slate-900'}`}
     >
-      {/* Title */}
-      <motion.h1
-        className={`text-3xl font-bold mb-6 ${isDark ? 'text-sky-400' : 'text-sky-600'}`}
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 0.3 }}
-      >
-        About Me
-      </motion.h1>
+      <header className="mb-10 max-w-3xl">
+        <p className={`mb-3 text-sm font-semibold uppercase tracking-[0.2em] ${headingClass}`}>
+          {t('about_eyebrow')}
+        </p>
+        <h1 className="mb-5 text-4xl font-bold tracking-tight sm:text-5xl">
+          {t('about_title')}
+        </h1>
+        <p className={`text-lg leading-8 ${isDark ? 'text-slate-300' : 'text-slate-600'}`}>
+          {t('about_lead')}
+        </p>
+      </header>
 
-      {/* Paragraphs */}
-      <motion.div
-        className="space-y-4 mb-10"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 0.7 }}
-      >
-        <p>{t('about_p1')}</p>
-        <p>{t('about_p2')}</p>
-        <p>{t('about_p3')}</p>
-        <p>{t('about_p4')}</p>
-      </motion.div>
+      <div className="grid gap-6 lg:grid-cols-[1.2fr_0.8fr]">
+        <article className={`rounded-3xl border p-6 sm:p-8 ${cardClass}`}>
+          <h2 className={`mb-5 text-xl font-bold ${headingClass}`}>
+            {t('about_journey_title')}
+          </h2>
+          <div className={`space-y-4 text-base leading-8 ${isDark ? 'text-slate-300' : 'text-slate-600'}`}>
+            <p>{t('about_p1')}</p>
+            <p>{t('about_p2')}</p>
+            <p>{t('about_p3')}</p>
+            <p>{t('about_p4')}</p>
+          </div>
+        </article>
 
-    {/* Skills */}
-    <motion.h1
-      className={`text-2xl font-bold mb-4 ${isDark ? 'text-sky-400' : 'text-sky-600'}`}
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      transition={{ delay: 1.2 }}
-    >
-      Skills
-    </motion.h1>
-
-    {/* Languages */}
-    <motion.div
-      className="space-y-4 mb-6"
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      transition={{ delay: 1.3 }}
-    >
-      <h3 className="text-xl font-medium mb-2">Languages</h3>
-      <div className="flex flex-wrap gap-4">
-        <Skill icon={<FaJs className="text-yellow-400" />} label="JavaScript" />
-        <Skill icon={<SiTypescript className="text-blue-500" />} label="TypeScript" />
-        <Skill icon={<FaHtml5 className="text-orange-600" />} label="HTML" />
-        <Skill icon={
-          <img
-            src="https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/files/python-logo-only.svg"
-            alt="Python"
-            className="w-4"
-          />
-        } label="Python" />
+        <aside className={`rounded-3xl border p-6 sm:p-8 ${cardClass}`}>
+          <h2 className={`mb-5 text-xl font-bold ${headingClass}`}>
+            {t('about_education_title')}
+          </h2>
+          <p className="font-semibold">{t('about_education_name')}</p>
+          <p className={`mt-2 text-sm leading-7 ${isDark ? 'text-slate-300' : 'text-slate-600'}`}>
+            {t('about_education_detail')}
+          </p>
+          <div className="mt-6 border-t border-current/10 pt-5">
+            <h3 className={`mb-3 text-sm font-semibold uppercase tracking-[0.12em] ${headingClass}`}>
+              {t('about_work_style_title')}
+            </h3>
+            <p className={`text-sm leading-7 ${isDark ? 'text-slate-300' : 'text-slate-600'}`}>
+              {t('about_work_style')}
+            </p>
+          </div>
+        </aside>
       </div>
-    </motion.div>
 
-    {/* Frameworks */}
-    <motion.div
-      className="space-y-4 mb-6"
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      transition={{ delay: 1.5 }}
-    >
-      <h3 className="text-xl font-medium mb-2">Frameworks</h3>
-      <div className="flex flex-wrap gap-4">
-        <Skill icon={<FaReact className="text-cyan-400" />} label="React" />
-        <Skill icon={<SiNextdotjs className="text-black dark:text-white" />} label="Next.js" />
-        <Skill icon={<FaNodeJs className="text-green-500" />} label="Node.js" />
-        <Skill icon={<SiExpress className="text-gray-400" />} label="Express.js" />
-        <Skill icon={<SiAstro className="text-purple-400" />} label="Astro" />
-      </div>
-    </motion.div>
-
-    {/* Styling */}
-    <motion.div
-      className="space-y-4 mb-6"
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      transition={{ delay: 1.7 }}
-    >
-      <h3 className="text-xl font-medium mb-2">Styling</h3>
-      <div className="flex flex-wrap gap-4">
-        <Skill icon={<SiTailwindcss className="text-sky-400" />} label="Tailwind CSS" />
-        <Skill icon={<FaCss3Alt className="text-blue-500" />} label="CSS" />
-        <Skill icon={<SiSass className="text-pink-400" />} label="Sass" />
-      </div>
-      </motion.div>
-
-      {/* Database */}
-      <motion.div
-        className="space-y-4 mb-6"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1.9 }}
-      >
-        <h3 className="text-xl font-medium mb-2">Database</h3>
-        <div className="flex flex-wrap gap-4">
-          <Skill icon={<SiMongodb className="text-green-700" />} label="MongoDB" />
-          <Skill icon={<BiLogoPostgresql className="text-blue-600" />} label="PostgreSQL" />
+      <section className="mt-10">
+        <div className="mb-5">
+          <h2 className="text-2xl font-bold">{t('skills_title')}</h2>
+          <p className={`mt-2 text-sm leading-6 ${isDark ? 'text-slate-400' : 'text-slate-500'}`}>
+            {t('skills_intro')}
+          </p>
         </div>
-      </motion.div>
-
-      {/* Tools */}
-      <motion.div
-        className="space-y-4 mb-6"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 2.1 }}
-      >
-        <h3 className="text-xl font-medium mb-2">Tools</h3>
-        <div className="flex flex-wrap gap-4">
-          <Skill icon={<FaGitAlt className="text-red-500" />} label="Git & GitHub" />
-          <Skill icon={<SiPostman className="text-orange-400" />} label="Postman" />
+        <div className="grid gap-6 md:grid-cols-2">
+          <div className={`rounded-3xl border p-6 ${cardClass}`}>
+            <h3 className={`mb-4 font-semibold ${headingClass}`}>
+              {t('skills_core_title')}
+            </h3>
+            <div className="flex flex-wrap gap-2">
+              {coreSkills.map((skill) => (
+                <span key={skill} className={`rounded-lg px-3 py-2 text-sm font-medium ${isDark ? 'bg-sky-400/10 text-sky-200' : 'bg-sky-50 text-sky-800'}`}>
+                  {skill}
+                </span>
+              ))}
+            </div>
+          </div>
+          <div className={`rounded-3xl border p-6 ${cardClass}`}>
+            <h3 className={`mb-4 font-semibold ${headingClass}`}>
+              {t('skills_exposure_title')}
+            </h3>
+            <div className="flex flex-wrap gap-2">
+              {projectTechnologies.map((skill) => (
+                <span key={skill} className={`rounded-lg px-3 py-2 text-sm font-medium ${isDark ? 'bg-white/10 text-slate-300' : 'bg-slate-100 text-slate-700'}`}>
+                  {skill}
+                </span>
+              ))}
+            </div>
+            <p className={`mt-4 text-xs leading-6 ${isDark ? 'text-slate-400' : 'text-slate-500'}`}>
+              {t('skills_exposure_note')}
+            </p>
+          </div>
         </div>
-      </motion.div>
-    </motion.div>
+      </section>
+    </motion.section>
   );
 };
 
