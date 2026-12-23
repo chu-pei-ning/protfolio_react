@@ -44,7 +44,7 @@ export const projects: Project[] = [
       <SiTypescript className="text-blue-400 text-xl" key="ts" />,
     ],
     github: 'https://github.com/chu-pei-ning/nodejs-chating_web',
-    demo: 'tt',
+    // A live demo URL can be added after it is verified.
 
   }
 ];
