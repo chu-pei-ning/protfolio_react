@@ -4,7 +4,6 @@
   "projects": "作品集",
   "contact": "聯絡我",
   "switch_lang": "English",
-
   "home_eyebrow": "你好，我是",
   "home_title": "祝珮寧",
   "home_availability": "開放初階職缺與合作機會",
@@ -17,7 +16,6 @@
   "home_profile_heading": "先理解需求，再動手解決。",
   "home_profile_description": "我習慣先釐清問題，再拆解成可執行的小步驟，透過實際專案練習與回饋，逐步改善成果與使用體驗。",
   "home_core_skills": "目前主要技術",
-
   "about_eyebrow": "經歷與技能",
   "about_title": "關於我",
   "about_lead": "從人力資源領域跨入網頁開發，將以人為本的思考方式帶進數位產品與網站實作。",
@@ -31,20 +29,17 @@
   "about_education_detail": "已完成網頁開發相關課程；此為課程修習經歷，並非正式學位或文憑。",
   "about_work_style_title": "我的工作方式",
   "about_work_style": "我重視清楚溝通、有條理地解決問題，以及持續改善。過去的人資經驗，也讓我習慣同時考量使用者需求與團隊合作流程。",
-
   "skills_title": "技術能力",
   "skills_intro": "以下將目前主要投入的技術，與曾在課程或專案中使用過的工具分開呈現。",
   "skills_core_title": "目前主要技術",
   "skills_exposure_title": "其他專案接觸技術",
   "skills_exposure_note": "這些技術曾出現在學習或專案實作中，不代表每一項都具有相同程度的熟練度。",
-
   "project_title": "精選作品",
   "projects_movie_web": "電影網站",
   "projects_simple_shopping_web": "購物網站",
   "teamprojects_chatting_web": "團隊聊天應用程式",
   "See_All_Projects": "查看全部作品",
   "back": "返回",
-
   "contact_form_title": "如果你有合作或工作機會，歡迎與我聯絡。",
   "contact_name": "姓名",
   "contact_email": "電子郵件",
@@ -52,5 +47,10 @@
   "contact_submit": "送出訊息",
   "contact_clear": "清除",
   "contact_success": "訊息已成功寄出。",
-  "contact_fail": "訊息寄送失敗，請稍後再試。"
+  "contact_fail": "訊息寄送失敗，請稍後再試。",
+  "projects_eyebrow": "實作作品",
+  "projects_intro": "以下整理了個人練習與團隊合作作品，呈現實際開發過程及使用的技術。",
+  "projects_movie_web_description": "使用 JavaScript 與 Sass 製作的電影瀏覽網站，著重於電影資訊的呈現與介面整理。",
+  "projects_simple_shopping_web_description": "以 JavaScript 互動功能及前端版面設計為練習重點的簡易購物網站。",
+  "teamprojects_chatting_web_description": "團隊合作開發的聊天應用程式，使用 Astro，並搭配 Node.js、Express、MongoDB 與 TypeScript。"
 }
