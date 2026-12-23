@@ -4,7 +4,6 @@
   "projects": "Projects",
   "contact": "Contact",
   "switch_lang": "中文",
-
   "home_eyebrow": "Hello, I'm",
   "home_title": "Julia Chu",
   "home_availability": "Open to entry-level opportunities",
@@ -17,7 +16,6 @@
   "home_profile_heading": "People first. Build with purpose.",
   "home_profile_description": "I like understanding the problem before jumping into a solution, learning through hands-on projects, and improving the details that make a website easier to use.",
   "home_core_skills": "Core technologies",
-
   "about_eyebrow": "Background & skills",
   "about_title": "About Me",
   "about_lead": "A former HR professional transitioning into web development, bringing a people-oriented perspective to building digital experiences.",
@@ -31,20 +29,17 @@
   "about_education_detail": "Completed web development coursework. This was a course of study, not a formal degree or diploma.",
   "about_work_style_title": "How I work",
   "about_work_style": "I value clear communication, thoughtful problem-solving, and steady improvement. My HR experience helps me consider both the user's needs and the team's workflow.",
-
   "skills_title": "Technical Skills",
   "skills_intro": "The skills below are grouped to distinguish my current core focus from technologies I have also used in coursework or projects.",
   "skills_core_title": "Core focus",
   "skills_exposure_title": "Additional project experience",
   "skills_exposure_note": "These technologies have appeared in my learning or project work; this list does not imply equal proficiency in every tool.",
-
   "project_title": "Selected Projects",
   "projects_movie_web": "Movie Website",
   "projects_simple_shopping_web": "Shopping Website",
   "teamprojects_chatting_web": "Team Chat Application",
   "See_All_Projects": "View All Projects",
   "back": "Back",
-
   "contact_form_title": "Have a project or opportunity in mind? I'd be happy to hear from you.",
   "contact_name": "Your name",
   "contact_email": "Your email",
@@ -52,5 +47,10 @@
   "contact_submit": "Send Message",
   "contact_clear": "Clear",
   "contact_success": "Message sent successfully.",
-  "contact_fail": "Message could not be sent. Please try again."
+  "contact_fail": "Message could not be sent. Please try again.",
+  "projects_eyebrow": "Selected work",
+  "projects_intro": "A selection of learning and team projects. Each project highlights practical implementation and the technologies used.",
+  "projects_movie_web_description": "A movie browsing website built with JavaScript and Sass, with a focus on presenting movie information in a clear interface.",
+  "projects_simple_shopping_web_description": "A simple shopping website created to practise JavaScript-driven interactions and front-end page styling.",
+  "teamprojects_chatting_web_description": "A team-built chat application using Astro and a Node.js / Express backend, with MongoDB and TypeScript in the stack."
 }
